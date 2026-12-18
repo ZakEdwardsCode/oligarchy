@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+*.log
+
+# Local deployment metadata (not part of the open-source repo)
+site/site-id.txt
