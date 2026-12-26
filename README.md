@@ -1,12 +1,14 @@
-# Oligarchy
+<h1 align="center">Oligarchy</h1>
 
-**A bright, realistic 2.5D AI data-center tycoon game that runs entirely in your browser.**
+<p align="center"><a href="https://oligarchy-rb0y3l-preview.freebuff.site/"><img src="docs/images/banner.webp" alt="The Oligarchy campus" width="100%"></a></p>
 
-Start with one pilot rack of H100 GPUs and grow a 30 MW campus of liquid-cooled Vera Rubin NVL72 racks. Along the way you learn how power, cooling, water, fiber and AI models really interact.
+<p align="center"><b>An AI data-centre tycoon game where the engineering is real.</b></p>
 
-[**Play the live demo**](https://oligarchy-rb0y3l-preview.freebuff.site/) · [Research dossier](docs/data-center-research.md) · [Component visual reference](docs/component-visual-reference.md)
+<p align="center"><a href="https://oligarchy-rb0y3l-preview.freebuff.site/">▶ Play the demo</a> &nbsp;·&nbsp; <a href="docs/data-center-research.md">Research notes</a> &nbsp;·&nbsp; <a href="docs/component-visual-reference.md">Component guide</a></p>
 
-![Oligarchy campus overview](docs/screenshots/07-overview.jpg)
+Start with one pilot rack of H100 GPUs and grow a 30 MW campus of liquid-cooled Vera Rubin NVL72 racks. Every GPU you add needs power, makes heat, uses water and fills network ports, so the fun is in finding the next bottleneck before it finds you.
+
+The whole map is drawn in code on a canvas. There are no image files in the game.
 
 ## What makes it different
 
